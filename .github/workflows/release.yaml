@@ -44,6 +44,8 @@ jobs:
           #fetch-depth: 0
       - name: terraform
         uses: hashicorp/setup-terraform@v3
+      - name: init
+        run: terraform init
       - run: terraform fmt -recursive
       - name: Checkov GitHub Action
         continue-on-error: true
