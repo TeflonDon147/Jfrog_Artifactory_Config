@@ -44,7 +44,7 @@ jobs:
           #fetch-depth: 0
       - name: terraform
         uses: hashicorp/setup-terraform@v3
-      - run: terraform fmt --recursive
+      - run: terraform fmt -recursive
       - name: Checkov GitHub Action
         continue-on-error: true
         uses: bridgecrewio/checkov-action@v12
