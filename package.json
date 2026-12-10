@@ -1,4 +1,9 @@
 {
   "name": "VPC-Release",
-  "version": "v1.0.0"
+  "version": "v1.0.0",
+  "devDependencies": {
+    "@semantic-release/git": "^11.0.1",
+    "@semantic-release/github": "^12.0.11",
+    "semantic-release": "^25.0.9"
+  }
 }
