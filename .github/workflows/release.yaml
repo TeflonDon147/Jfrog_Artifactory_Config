@@ -32,9 +32,9 @@ jobs:
     needs: release
     if: success()
     runs-on: ubuntu-latest
-    #defaults:
-      #run:
-        #working-directory: ./vpc
+    defaults:
+      run:
+        working-directory: ./VPC
 
     steps:
       - name: checkout
