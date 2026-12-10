@@ -47,7 +47,7 @@ jobs:
       - name: initialize
         run: terraform init
       - name: format
-      - run: terraform fmt -recursive
+        run: terraform fmt -recursive
       - name: Checkov GitHub Action
         continue-on-error: true
         uses: bridgecrewio/checkov-action@v12
