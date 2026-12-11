@@ -9,3 +9,7 @@ output "public" {
 output "vpc-id" {
   value = aws_vpc.teflon.id
 }
+
+output "arn" {
+  value = aws_vpc.teflon.arn
+}
